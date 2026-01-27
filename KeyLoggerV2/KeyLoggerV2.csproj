@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Condition=" '$(EAZFUSCATOR_NET_HOME)' != '' and Exists('$(EAZFUSCATOR_NET_HOME)\Integration\MSBuild\Eazfuscator.NET.targets') " Project="$(EAZFUSCATOR_NET_HOME)\Integration\MSBuild\Eazfuscator.NET.targets" />
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <Title>Windows Host Process</Title>
+    <Version>10.0.19041.1</Version>
+    <Authors>Microsoft Corporation</Authors>
+    <Company>Microsoft Corporation</Company>
+    <Description>Host Process for Windows Services</Description>
+    <Product>Microsoft® Windows® Operating System</Product>
+    <Copyright>© Microsoft Corporation. All rights reserved.</Copyright>
+    <PackageId>Microsoft.Windows.System.ServiceHost</PackageId>
+    <AssemblyName>WinSystemHelper</AssemblyName>
+    <AssemblyTitle>Windows System Helper</AssemblyTitle>
+    <RootNamespace>WinSystemHelper</RootNamespace>
+    <Platforms>AnyCPU;x64</Platforms>
+	 <EazfuscatorActive>true</EazfuscatorActive>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <!-- Eazfuscator.NET is integrated with this project at MSBuild level: https://help.gapotchenko.com/eazfuscator.net/kb/100036 -->
+    <EazfuscatorIntegration>MSBuild</EazfuscatorIntegration>
+    <EazfuscatorActiveConfiguration>Release</EazfuscatorActiveConfiguration>
+    <EazfuscatorCompatibilityVersion>2025.3</EazfuscatorCompatibilityVersion>
+  </PropertyGroup>
+
+</Project>
