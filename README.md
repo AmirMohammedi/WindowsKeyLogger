@@ -1,5 +1,12 @@
-
 # KeyLoggerV2
+
+> [!NOTE]
+> **Educational / authorized-testing project.** I built this to learn how keystroke
+> capture, hybrid encryption (RSA + AES) and client–server exfiltration actually work,
+> as part of studying computer security. It is meant for your own machines or a lab you
+> are allowed to test. Do not run it on anyone else's system. You alone are responsible
+> for how you use it, and local laws apply.
+
 
 > [!WARNING]
 > **LEGAL DISCLAIMER**: This software is provided for **EDUCATIONAL PURPOSES ONLY**. The author assumes no responsibility for any misuse or damage caused by this program. It is the end user's responsibility to obey all applicable local, state, and federal laws. Do not use this software on systems you do not own or have explicit permission to monitor.
